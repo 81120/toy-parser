@@ -211,8 +211,7 @@ unparsed input at the point of failure for debugging.
 3. **Recursion**: Wrap self-references in `ToyParser.lazy/1`
 4. **Type Specifications**: Use the provided `t:ToyParser.parser/1` type for
    better code clarity
-5. **Testing**: Test parsers with both valid and invalid inputs; doctests
-   make great examples
+5. **Testing**: Test parsers with both valid and invalid inputs
 
 ## Contributing
 

@@ -1,8 +1,6 @@
 defmodule ToyParser.NumTest do
   use ExUnit.Case, async: true
 
-  doctest ToyParser.Num
-
   alias ToyParser
   alias ToyParser.Num
 

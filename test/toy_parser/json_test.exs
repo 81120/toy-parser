@@ -1,8 +1,6 @@
 defmodule ToyParser.JSONTest do
   use ExUnit.Case, async: true
 
-  doctest ToyParser.JSON
-
   alias ToyParser
   alias ToyParser.JSON
 

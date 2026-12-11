@@ -10,7 +10,7 @@ building complex parsers from simple ones.
 - **Number Parsing**: Integers, floats, and signed numbers
 - **JSON Parser**: Complete JSON parser producing plain Elixir terms
 - **Zero Dependencies**: Pure Elixir implementation
-- **Documented**: Every public function has typespecs, doctests, and examples
+- **Typed**: Every public function has typespecs
 
 ## Getting Started
 
@@ -64,7 +64,7 @@ iex> ToyParser.run(key_value, "key : value")
 ## Build and Test
 
 ```bash
-$ mix test        # unit tests + doctests
+$ mix test        # unit tests
 $ mix docs        # generate API documentation
 ```
 
@@ -72,7 +72,6 @@ $ mix docs        # generate API documentation
 
 - [User Guide](docs/guide.md) - Comprehensive documentation with examples
 - API Reference - Run `mix docs` and open `doc/index.html`
-- Module documentation and doctests in each module's source
 
 ## Project Structure
 
@@ -83,7 +82,7 @@ lib/
 │   ├── text.ex           # String/char/whitespace/token/quoted-string parsers
 │   ├── num.ex            # Number parsing
 │   └── json.ex           # JSON parser producing plain Elixir terms
-└── test/                 # ExUnit tests, doctests, and fixtures
+└── test/                 # ExUnit tests and fixtures
 ```
 
 ## Contributing
