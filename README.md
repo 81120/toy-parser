@@ -86,23 +86,6 @@ lib/
 └── test/                 # ExUnit tests, doctests, and fixtures
 ```
 
-## Migration from the Erlang version (1.x)
-
-This library was originally implemented in Erlang (`core`, `str`, `num`,
-`json` modules). The Elixir rewrite changes some behavior deliberately:
-
-| Before (Erlang)                        | After (Elixir)                                    |
-|----------------------------------------|---------------------------------------------------|
-| `{:object, [{key, value}]}` tuples     | plain maps (`%{key => value}`), last duplicate key wins |
-| `{:array, [...]}`, `{:string, ...}`    | plain lists / binaries                            |
-| `{:null, <<>>}`                        | `nil`                                             |
-| `core:seq_map/1` returned reversed values | `ToyParser.sequence/1` returns values in order |
-| No string escape handling              | `\"`, `\\`, `\n`, `\t`, `\uXXXX`, ... are unescaped |
-| `one_or_more(core:pure(1))` crashed    | `ToyParser.some/1` accepts zero-width parsers once and stops |
-
-Module mapping: `core` → `ToyParser`, `str` → `ToyParser.Text`,
-`num` → `ToyParser.Num`, `json` → `ToyParser.JSON`.
-
 ## Contributing
 
 Contributions are welcome! Please:
