@@ -1,20 +1,25 @@
-.rebar3
-_build
-_checkouts
-_vendor
-.eunit
-*.o
+# Mix / Elixir
+_build/
+deps/
+.elixir_ls/
 *.beam
-*.plt
+mix.lock
+erl_crash.dump
+
+# Generated documentation
+doc/
+
+# Tooling state
+.deveco/
+
+# Editors / OS
+.idea/
+*.iml
 *.swp
 *.swo
-.erlang.cookie
-ebin
-log
-erl_crash.dump
-.rebar
-logs
-.idea
-*.iml
-rebar3.crashdump
 *~
+.DS_Store
+
+# Logs
+log/
+logs/
